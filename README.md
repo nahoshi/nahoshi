@@ -8,7 +8,7 @@ Se uma ideia me vem à cabeça, é bem provável que eu a construa e publique.
 
 Minhas principais tecnologias são Svelte, TypeScript, Tailwind, Python e Flutter. Minhas ferramentas favoritas são Emacs, Terminal e muito git.
 
-Tenho vários projetos salvos, mas meu favorito é a [Lein](https://github.com/nahoshi/lein) minha árvore de links.
+Tenho vários projetos salvos, mas meu favorito é a [Lein](https://github.com/nahoshi/lein) meu site pessoal, onde faço de tudo, des Árvore de links até blog.
 
 #### Curiosidades:
 
